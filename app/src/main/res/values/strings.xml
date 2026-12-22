@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Klassomat</string>
+    <string name="shortcut_groups">Gruppen</string>
+    <string name="shortcut_groups_long">Gruppen bilden</string>
+    <string name="shortcut_time">Zeit</string>
+    <string name="shortcut_time_long">Stoppuhren</string>
+</resources>
