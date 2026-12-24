@@ -1,0 +1,16 @@
+.gradle/
+.kotlin/
+build/
+app/build/
+dist/
+*.apk
+*.aab
+local.properties
+tools/icon-klassomat-light.webp
+keystore.properties
+keystore/
+*.jks
+*.keystore
+.idea/
+*.iml
+.DS_Store
